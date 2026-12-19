@@ -1,0 +1,103 @@
+{
+  "skills": {
+    "ad-copy": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "a8c14b0f25a8c1ef54bf1a48c2ace1296f8b92bd088ea85534b38f6472a8de8f",
+      "skillPath": "ad-copy/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "angle-finder": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "118ac7ea4191114eb83064ffd3f736fd55284a4a8498c434f858bb23cb0e79c9",
+      "skillPath": "angle-finder/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "compliance-checker": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "2bc4428c0658d843d3f6a4ac30dff97d15728e59e8304c3e585594aa1d8d12fe",
+      "skillPath": "compliance-checker/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "copychief": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "03e04a67c9c0e2f8421885e8a3be0a546b5e831f68a156176da9488161f7e55d",
+      "skillPath": "copychief/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "copywriting": {
+      "commit": "90606af73c0848bc7d86e011a2e305c83961e0b3",
+      "computedHash": "2446a866518cae9503a96bb691c7233521bb99d0fc54b33a18d8bd8c4555609b",
+      "skillPath": "skills/copywriting/SKILL.md",
+      "source": "coreyhaines31/marketingskills",
+      "sourceType": "github"
+    },
+    "direct-response-copy": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "88fc4fbfc5171eb8129fb2e494f4762604305188f800e658bdc81c0630513f3d",
+      "skillPath": "direct-response-copy/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "ecommerce-content-marketing": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "f20024338688e526d73c9d0fd0c9f7efa3c7b1a452b31e36be9db1d22e444318",
+      "skillPath": "ecommerce-content-marketing/SKILL.md",
+      "source": "nexscope-ai/eCommerce-Skills",
+      "sourceType": "github"
+    },
+    "ecommerce-email-marketing-builder": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "cadf7068d4a935eebb150cbce7baef34d9d1bb5fc7e24e56d459d2eba0960b9e",
+      "skillPath": "ecommerce-email-marketing-builder/SKILL.md",
+      "source": "nexscope-ai/eCommerce-Skills",
+      "sourceType": "github"
+    },
+    "ecommerce-landing-page": {
+      "commit": "55c38c0fcc487d68041199cbd6a6c70fdd3d1f8a",
+      "computedHash": "ab0fe96d6afade5226c2e6c03fa39defc30941f0b54fef07b19649aa6c48a21e",
+      "skillPath": "ecommerce-landing-page/SKILL.md",
+      "source": "nexscope-ai/eCommerce-Skills",
+      "sourceType": "github"
+    },
+    "ecommerce-visual-copywriting": {
+      "commit": "53a11da4542c056ee13109409bf57739389b6ed6",
+      "computedHash": "593b07597ac478c4f5686c22769ad84b15ce2cf640536d943e38f4928f184099",
+      "skillPath": "SKILL.md",
+      "source": "feichanggege/ecommerce-visual-copywriting-skill",
+      "sourceType": "github"
+    },
+    "funnel-teardown": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "d540f82047a5e3893a75dd5fd5ab4ce4794b5125ae1e63652b902086976f4f3e",
+      "skillPath": "funnel-teardown/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "hebrew-content-writer": {
+      "commit": "ef17a8a79500c19072b3b8c0d28be69c50ab7ffd",
+      "computedHash": "a4ede0f4704d8f5247ef838ab6b55150d217f937732f4b98b857c29bdbd74864",
+      "skillPath": "hebrew-content-writer/SKILL.md",
+      "source": "skills-il/localization",
+      "sourceType": "github"
+    },
+    "landing-page-copy": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "eef68f77ab718211a3e0f4519eac40b176215563b7e5af5950042b6ec383048c",
+      "skillPath": "landing-page-copy/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    },
+    "static-ad": {
+      "commit": "0f6a04b7e9be99aa0febbc522ec3a3a466942f1b",
+      "computedHash": "b45faa352960d1643bf777d226af204a2c7570734df3a4a2e0c482d58475aea5",
+      "skillPath": "static-ad/SKILL.md",
+      "source": "robpalmer99/claude-code-copywriting-skills",
+      "sourceType": "github"
+    }
+  },
+  "version": 2
+}
